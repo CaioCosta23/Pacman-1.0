@@ -38,6 +38,8 @@ typedef struct {
 typedef struct {
     Posicao posicao;
 }Comida;
+
+// // Estrutura (T.A.D.) que representa (contém os dados de) um mapa;
 typedef struct {
     int linhas, colunas;
     char posicoes[MAXIMO_LINHAS][MAXIMO_COLUNAS];
