@@ -1,9 +1,7 @@
 #include <stdio.h>
 
-/**
- * @brief Definição de representação de caracteres, quantidades e dados padrões do jogo;
- * 
- */
+// Definição de representação de caracteres, quantidades e dados padrões do jogo;
+
 #define MAXIMO_LINHAS 40
 #define MAXIMO_COLUNAS 100
 
@@ -23,4 +21,31 @@
 #define FANTASMA_P 'P'
 #define FANTASMA_I 'I'
 #define FANTASMA_C 'C'
+
+// ----------------------------------------------------------------------------------------
+
+// Estrutura (T.A.D.) que representa (contém os dados de) uma posição;
+typedef struct {
+    int x, y;
+}Posicao;
+
+// Estrutura (T.A.D.) que representa (contém os dados de) um portal;
+typedef struct {
+    Posicao posicao;
+}Portal;
+
+// Estrutura (T.A.D.) que representa (contém os dados de) uma comida (pontuação);
+typedef struct {
+    Posicao posicao;
+}Comida;
+typedef struct {
+    int linhas, colunas;
+    char posicoes[MAXIMO_LINHAS][MAXIMO_COLUNAS];
+}Mapa;
+
+// Estrutura (T.A.D.) que representa (contém os dados de) um "pacman";
+typedef struct {
+    Posicao posicao;
+}Pacman;
+
 
